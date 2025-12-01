@@ -1,0 +1,8 @@
+py-libp2p>=0.3.0
+web3>=6.11.0
+flask>=3.0.0
+flask-cors>=4.0.0
+python-dotenv>=1.0.0
+trio>=0.23.0
+multiaddr>=0.0.9
+
